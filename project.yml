@@ -1,0 +1,64 @@
+name: Selkie
+options:
+  bundleIdPrefix: com.yorben
+  deploymentTarget:
+    macOS: "26.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    CODE_SIGN_STYLE: Manual
+    # Ad hoc, so it builds for anybody. With your own certificate macOS remembers which apps you allowed
+    # across builds: add CODE_SIGN_IDENTITY="Apple Development" DEVELOPMENT_TEAM=<yours> to xcodebuild.
+    CODE_SIGN_IDENTITY: "-"
+    ENABLE_HARDENED_RUNTIME: NO
+    ENABLE_USER_SCRIPT_SANDBOXING: NO
+targets:
+  Selkie:
+    type: application
+    platform: macOS
+    sources:
+      - path: Selkie
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.yorben.Selkie
+        PRODUCT_NAME: Selkie
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        GENERATE_INFOPLIST_FILE: NO
+    info:
+      path: Selkie/Info.plist
+      properties:
+        CFBundleName: Selkie
+        CFBundleDisplayName: Selkie
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        CFBundleIconName: AppIcon
+        LSApplicationCategoryType: public.app-category.utilities
+        LSMinimumSystemVersion: $(MACOSX_DEPLOYMENT_TARGET)
+        LSUIElement: true
+        NSPrincipalClass: NSApplication
+        NSHumanReadableCopyright: "MIT License. Yorben Vander Sleyen."
+  SelkieTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: SelkieTests
+      - path: Selkie/Pad/PadMachine.swift
+      - path: Selkie/Pad/HoldKey.swift
+      - path: Selkie/App/Preferences.swift
+      - path: Selkie/System/PadAction.swift
+      - path: Selkie/System/Volume.swift
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: com.yorben.SelkieTests
+schemes:
+  Selkie:
+    build:
+      targets:
+        Selkie: all
+        SelkieTests: [test]
+    test:
+      targets: [SelkieTests]
