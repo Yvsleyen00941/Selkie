@@ -6,6 +6,8 @@
 [![Swift](https://img.shields.io/badge/Swift-5-orange?style=flat-square&logo=swift)](https://swift.org)
 [![Platform](https://img.shields.io/badge/Platform-macOS%2026%2B-lightgrey?style=flat-square&logo=apple)](https://yorben.me/selkie/)
 
+About Selkie in: [Deutsch](https://yorben.me/selkie/de/) · [Français](https://yorben.me/selkie/fr/) · [Español](https://yorben.me/selkie/es/) · [Português](https://yorben.me/selkie/pt/) · [Italiano](https://yorben.me/selkie/it/) · [Nederlands](https://yorben.me/selkie/nl/) · [Polski](https://yorben.me/selkie/pl/) · [Türkçe](https://yorben.me/selkie/tr/) · [Bahasa Indonesia](https://yorben.me/selkie/id/) · [Русский](https://yorben.me/selkie/ru/) · [日本語](https://yorben.me/selkie/ja/) · [한국어](https://yorben.me/selkie/ko/) · [简体中文](https://yorben.me/selkie/zh/)
+
 **Selkie is a free, open-source Mac app that turns the edges of your trackpad into sliders.** Hold right ⌘ and
 slide: volume is a tide on the right edge, brightness is the sun on the left. Let go, and it's your normal trackpad.
 
@@ -90,6 +92,11 @@ ditto build/Build/Products/Release/Selkie.app /Applications/Selkie.app
 | `-SelkieSelfTest YES` | Sends pretend fingers through the whole app and checks the real volume, brightness and windows, then puts everything back |
 | `-SelkieShots <folder>` | Photographs every screen, then quits |
 | `-SelkieShots <folder> -SelkieFilm YES` | Films the animation above |
+
+## New to the trackpad, or to the Mac?
+
+- [Every MacBook trackpad gesture, animated](https://yorben.me/trackpad/): 15 gestures that move, a drawn trackpad to practise on and a cheat sheet to save.
+- [Windows shortcuts on a Mac](https://yorben.me/windows-to-mac/): press the one you know, and a Mac keyboard lights up with the right keys.
 
 ## Not yet
 
