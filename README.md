@@ -65,6 +65,9 @@ no Dock icon.
 - **What a finger means** is decided in one pure state machine, [`PadMachine.swift`](Selkie/Pad/PadMachine.swift),
   with unit tests.
 
+The whole story, with the code: [Reading every finger on a Mac's trackpad, without asking for permission](https://yorben.me/articles/reading-fingers-mac-trackpad.html).
+The two sliders are also a [Swift package](https://github.com/Yvsleyen00941/SelkieSliders), for your own SwiftUI app.
+
 ## Build it yourself
 
 Needs Xcode 27.3 or later and [XcodeGen](https://github.com/yonaskolb/XcodeGen).
