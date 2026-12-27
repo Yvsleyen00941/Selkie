@@ -11,6 +11,11 @@ slide: volume is a tide on the right edge, brightness is the sun on the left. Le
 
 ![Selkie in action: a finger slides the tide in and out on the right edge, then lowers and raises the sun on the left](docs/selkie.gif)
 
+No Mac at hand? The same tide runs in your browser, but there everybody on earth has the same slider. This is how loud
+the world is right now:
+
+[![The world's volume, live](https://world-volume.yorben.workers.dev/badge.svg)](https://yorben.me/volume/)
+
 This is version 0.1, the first public version.
 
 ## Install
